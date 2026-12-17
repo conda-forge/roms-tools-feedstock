@@ -1,5 +1,5 @@
 {% set name = "roms-tools" %}
-{% set version = "5.5.0" %}
+{% set version = "5.6.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/roms_tools-{{ version }}.tar.gz
-  sha256: 2644042010fef87579a1d495b317703879d02df6e5eb7925f7326a34febfdab2
+  sha256: 0a0a6fbe1b2cabb890cb53e6a3c282fa2d8272f20e8168936a45877bba65faa8
 
 build:
   noarch: python
